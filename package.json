@@ -41,7 +41,7 @@
         "chalk":                "4.0.0",
         "rimraf":               "3.0.2",
         "iconv-lite":           "0.5.1",
-        "glob":                 "7.1.6"
+        "glob":                 "14.0.6"
     },
     "engines": {
         "node":                 ">=8.0.0"
